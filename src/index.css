@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 255 251 235; /* amber-50 */
+    --foreground: 28 25 23; /* stone-900 */
+  }
+
+  html {
+    @apply text-[18px] md:text-[20px] antialiased touch-manipulation;
+  }
+
+  body {
+    @apply bg-amber-50 text-stone-900 min-h-screen overflow-x-hidden;
+  }
+
+  /* Improve tap targets on mobile */
+  button, a {
+    @apply min-h-[44px] min-w-[44px] flex items-center justify-center cursor-pointer;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-red-600 text-white font-bold py-3 px-6 rounded-xl shadow-md active:scale-95 transition-transform text-xl;
+  }
+  
+  .card {
+    @apply bg-white rounded-2xl shadow-lg border-2 border-amber-100 overflow-hidden;
+  }
+}
